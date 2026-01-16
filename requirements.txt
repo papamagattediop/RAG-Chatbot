@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+pillow
+langchain
+chromadb
+sentence-transformers
+streamlit
+pyyaml
+fitz
+PyMuPDF
